@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather board</title>
+</head>
+<body>
+    <h2>Дошка атмосферних вимірювань</h2>
+
+    <table style ='width: 100%;'>
+        <tr>
+            <th>id</th>
+            <th>Текст</th>
+            <th>Дата</th>
+            <th>Температура, С</th>
+            <th>Тиск, мм.р.ст.</th>
+            <th>Вологість</th>
+        </tr>
+        {% for post in post_list %}
+        <tr>
+            <td>{{ post.id }}</td>
+            <td>{{ post.text }}</td>
+            <td>{{ post.data }}</td>
+            <td>{{ post.temperature }}</td>
+            <td>{{ post.pressure }}</td>
+            <td>{{ post.humidity }}</td>
+        </tr>
+        {% endfor %} 
+    </table>
+</body>
+</html>
+
